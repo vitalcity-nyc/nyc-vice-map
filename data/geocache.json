@@ -5666,6 +5666,14 @@
 "lon": -73.877928,
 "postalcode": "11372"
 },
+"883 8TH AVE, NEW YORK, NY 10019": {
+"borough": "Manhattan",
+"housenumber": "883",
+"label": "883 8 AVENUE, New York, NY, USA",
+"lat": 40.76415,
+"lon": -73.985096,
+"postalcode": "10019"
+},
 "89 EAST 42ND ST/MAIN CONCOURSE, NEW YORK, NY 10017": null,
 "89 EAST 42ND STREET, NEW YORK, NY 10017": {
 "borough": "Manhattan",

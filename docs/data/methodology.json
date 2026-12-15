@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T22:22:49+00:00",
+  "generated_at": "2026-12-15T05:58:34+00:00",
   "counts": {
-    "liquor": 1488,
-    "beer": 6716,
+    "liquor": 1486,
+    "beer": 6733,
     "cannabis": 414,
     "cannabis_open": 310,
     "tobacco": 3797,
-    "total": 12415
+    "total": 12430
   },
-  "mapped_features": 12379,
+  "mapped_features": 12394,
   "geocoding": {
     "needed": 463,
     "placed": 419,
-    "stacked": 171,
-    "replaced": 150
+    "stacked": 169,
+    "replaced": 149
   },
   "unmapped": [
     {
